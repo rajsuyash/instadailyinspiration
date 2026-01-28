@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+config.py
+assets/background_videos/*
+assets/temp/*
+assets/output/*
+assets/background_music/*
+!assets/background_videos/.gitkeep
+!assets/background_music/.gitkeep
+.DS_Store

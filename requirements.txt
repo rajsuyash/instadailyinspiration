@@ -1,0 +1,7 @@
+moviepy
+requests
+python-dotenv
+openai
+elevenlabs
+schedule
+yt-dlp
